@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Weather — Flask</title>
+  <link rel="stylesheet" href="/static/weather.css">
+</head>
+<body>
+  <main class="weather-app">
+    <h1>Current Weather</h1>
+    <form id="city-form">
+      <input id="city-input" placeholder="Enter city name" autocomplete="off" />
+      <button type="submit">Get Weather</button>
+    </form>
+
+    <section id="result" class="hidden">
+      <h2 id="city-name"></h2>
+      <div class="row">
+        <img id="icon" src="" alt="" />
+        <div>
+          <div id="temp" class="temp"></div>
+          <div id="desc" class="desc"></div>
+        </div>
+      </div>
+      <pre id="raw" class="raw hidden"></pre>
+    </section>
+    <div id="error" class="error hidden"></div>
+  </main>
+  <script src="/static/weather.js"></script>
+</body>
+</html>
